@@ -1,0 +1,2 @@
+Material,Grain size d (μm),sigma_crit_true (MPa),tau_crit (MPa),b (nm),m (Schmid),k_HP (MPa*μm^0.5),sigma_eff = sigma_crit - k_HP/sqrt(d) (MPa),C (dimensionless),Estimated SFE (mJ/m^2)
+Coarse-grained SUS316L,60.0,431.0,172.4,0.255,0.4,100.0,418.1,0.8207,35.0
